@@ -1,0 +1,2 @@
+#!/bin/sh
+~/.local/bin/r3 "$(dirname "$0")/main.reb"
