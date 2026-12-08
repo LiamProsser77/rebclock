@@ -1,9 +1,8 @@
 REBOL [
-print "=========="
-print "RebClock setup"
-print "=========="
+    Title: "Rebclock"
+]
 
-print "What time is it:"
-time: input
-print time
+forever [
+    print now/time
+    wait 1
 ]
